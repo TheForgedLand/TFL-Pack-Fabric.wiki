@@ -1,0 +1,57 @@
+- [**Additional Structures**](https://curseforge.com/minecraft/mc-mods/additional-structures) - Adds >180 new structures that integrate perfectly into your world!
+- [**Better Rubidium Video Settings Button**](https://curseforge.com/minecraft/mc-mods/brvsb) - Better Sodium Video Settings Button Unofficial Forge Port
+- [**Chimes**](https://curseforge.com/minecraft/mc-mods/chimes) - Wind chimes that create ambient noises for your base.
+- [**Chipped**](https://curseforge.com/minecraft/mc-mods/chipped) - Every block deserves a friend.
+- [**ConnectedTexturesMod**](https://curseforge.com/minecraft/mc-mods/ctm) - A resource pack extension library
+- [**Create**](https://curseforge.com/minecraft/mc-mods/create) - Aesthetic Technology that empowers the Player
+- [**Create Enchantment Industry**](https://curseforge.com/minecraft/mc-mods/create-enchantment-industry) - Automatic Enchanting, with Create.
+- [**Create Slice & Dice**](https://curseforge.com/minecraft/mc-mods/slice-and-dice) - Making automation for Farmers Delight more sensible
+- [**Create: Structures**](https://curseforge.com/minecraft/mc-mods/create-structures) - Add-on for Create that implements naturally generating structures containing early-game Create contraptions and items.
+- [**CullLessLeaves Reforged (Unofficial)**](https://curseforge.com/minecraft/mc-mods/culllessleaves-reforged) - Gives you a 9% fps improvement for leaves rendering
+- [**Easy Villagers**](https://curseforge.com/minecraft/mc-mods/easy-villagers) - Never get annoyed by villagers again!
+- [**End's Delight**](https://curseforge.com/minecraft/mc-mods/ends-delight) - An addon mod for Farmer's Delight based around adding culinary content to the end!
+- [**Entity Culling Fabric/Forge**](https://curseforge.com/minecraft/mc-mods/entityculling) - Using async path-tracing to hide Tiles/Entities that are not visible
+- [**Explorify – Dungeons & Structures**](https://curseforge.com/minecraft/mc-mods/explorify) - An integrated vanilla-friendly collection of new dungeons and structures
+- [**Farmer's Delight**](https://curseforge.com/minecraft/mc-mods/farmers-delight) - A cozy expansion to farming and cooking!
+- [**Handcrafted**](https://curseforge.com/minecraft/mc-mods/handcrafted) - Make your house a home!
+- [**Immersive structures**](https://curseforge.com/minecraft/mc-mods/immersive-structures) - Additional structure packs
+- [**Magnesium/Rubidium Dynamic Lights**](https://curseforge.com/minecraft/mc-mods/dynamiclights-reforged) - A dynamic lighting mod that works with Forge Sodium (Magnesium or Rubidium)
+- [**Magnesium/Rubidium Extras**](https://curseforge.com/minecraft/mc-mods/magnesium-extras) - An add-on mod for Magnesium or Rubidium (Forge Sodium) that adds new features, bug fixes, and customization.
+- [**MemoryLeakFix**](https://curseforge.com/minecraft/mc-mods/memoryleakfix) - A mod that fixes random memory leaks for both the client and server
+- [**Nature's Compass**](https://curseforge.com/minecraft/mc-mods/natures-compass) - Nature's Compass is an item that allows you to locate biomes anywhere in the world.
+- [**OpenBlocks Elevator**](https://curseforge.com/minecraft/mc-mods/openblocks-elevator) - Port of OpenBlocks Elevator.
+- [**Origins++**](https://curseforge.com/minecraft/mc-mods/origins-plus-plus) - A collection of more than 100 origins to fully expand the origins experience.
+- [**Origins: Classes (Forge)**](https://curseforge.com/minecraft/mc-mods/origins-classes-forge) - An unofficial Forge port for Origins: Classes
+- [**Pehkui**](https://curseforge.com/minecraft/mc-mods/pehkui) - Allows resizing of most entities, shrinking their size smaller or growing them larger
+- [**Resourceful Lib**](https://curseforge.com/minecraft/mc-mods/resourceful-lib) - Lib for Team Resourceful and more
+- [**Roughly Enough Items Fabric/Forge (REI)**](https://curseforge.com/minecraft/mc-mods/roughly-enough-items) - Clean and Customizable. An easy way to browse recipes. Alternative to JEI Just Enough Items.
+- [**Roughly Enough Professions (REP)**](https://curseforge.com/minecraft/mc-mods/roughly-enough-professions-rep) - An REI addon that adds profession workstations
+- [**Roughly Enough Resources**](https://curseforge.com/minecraft/mc-mods/roughly-enough-resources) - Worldgen support for Roughly Enough Items
+- [**Roughly Enough Trades**](https://curseforge.com/minecraft/mc-mods/roughly-enough-trades) - Adds REI category for villager trades
+- [**Rubidium**](https://curseforge.com/minecraft/mc-mods/rubidium) - Unofficial Fork of CaffeineMC's "Sodium", made to work with FML
+- [**Rubidium Extra**](https://curseforge.com/minecraft/mc-mods/rubidium-extra) - Port of Sodium Extra to work with Rubidium on FML
+- [**Sophisticated Backpacks**](https://curseforge.com/minecraft/mc-mods/sophisticated-backpacks) - Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades
+- [**Sophisticated Core**](https://curseforge.com/minecraft/mc-mods/sophisticated-core) - Library mod for Sophisticated mods
+- [**Sophisticated Storage**](https://curseforge.com/minecraft/mc-mods/sophisticated-storage) - Storage mod with multiple tiers and functional upgrades
+- [**Starlight (Forge)**](https://curseforge.com/minecraft/mc-mods/starlight-forge) - Rewrites the light engine to fix lighting performance and lighting errors
+- [**TexTrue's Rubidium Options**](https://curseforge.com/minecraft/mc-mods/textrues-rubidium-options) - Reese's Sodium Options Unofficial Forge port
+- [**The Twilight Forest**](https://curseforge.com/minecraft/mc-mods/the-twilight-forest) - A realm basked in mystery and eerie twilight, you will overpower terrifying creatures and secure the adventure of a lifetime; in the Twilight Forest.
+- [**Twilight's Flavors & Delight**](https://curseforge.com/minecraft/mc-mods/twilights-flavors-delight) - Crossover between Twilight Forest and Farmer's Delight, and Neapolitan
+- [**Visuality: Reforged**](https://curseforge.com/minecraft/mc-mods/visuality-reforged) - Little visual improvements by adding a bunch of new particles.
+- [**Xaero's Minimap**](https://curseforge.com/minecraft/mc-mods/xaeros-minimap) - Displays the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.
+- [**Xaero's World Map**](https://curseforge.com/minecraft/mc-mods/xaeros-world-map) - Adds a fullscreen worldmap which shows you what you have explored in the world. Can work together with Xaero's Minimap.
+- [**XL Packets**](https://curseforge.com/minecraft/mc-mods/xl-packets) - Fixes disconnections caused by large datapacks
+- [**Architectury API (Fabric/Forge)**](https://curseforge.com/minecraft/mc-mods/architectury-api) - An intermediary api aimed to ease developing multiplatform mods.
+- [**Cloth Config API (Fabric/Forge)**](https://curseforge.com/minecraft/mc-mods/cloth-config) - Config Screen API for Minecraft
+- [**Connectivity[Forge/Fabric]**](https://curseforge.com/minecraft/mc-mods/connectivity) - Fix Login timeouts, Packet sizes errors, Payloads errors, ghostblocks and more.
+- [**Caelus API (Forge)**](https://curseforge.com/minecraft/mc-mods/caelus) - A coremod and API to provide developers access to elytra flight mechanics through an entity attribute.
+- [**Kotlin for Forge**](https://curseforge.com/minecraft/mc-mods/kotlin-for-forge) - Adds a Kotlin language loader and provides some optional utilities.
+- [**KubeJS**](https://curseforge.com/minecraft/mc-mods/kubejs) - Edit recipes, add new custom items, script world events, all in JavaScript!
+- [**KubeJS Create**](https://curseforge.com/minecraft/mc-mods/kubejs-create) - KubeJS Create integration
+- [**Rhino**](https://curseforge.com/minecraft/mc-mods/rhino) - A fork of Mozilla's Rhino library, modified for use in mods
+- [**Lazy DataFixerUpper(LazyDFU) [FORGE]**](https://curseforge.com/minecraft/mc-mods/lazy-dfu-forge) -  Makes the initialization of DataFixerUpper "lazy" 
+- [**AppleSkin**](https://curseforge.com/minecraft/mc-mods/appleskin) - Adds some useful information about food/hunger to the HUD
+- [**Clumps**](https://curseforge.com/minecraft/mc-mods/clumps) - Clumps XP orbs together to reduce lag
+- [**Simple Voice Chat**](https://curseforge.com/minecraft/mc-mods/simple-voice-chat) - A working voice chat in Minecraft!
+- [**Origins (Forge)**](https://modrinth.com/mod/origins-forge) - This is an unofficial forge port of the Origins mod for fabric
+- [**Origins: Accessibilities**](https://modrinth.com/mod/origins-accessibilities) - A addon for the Origins mod, making your Origins life easier
