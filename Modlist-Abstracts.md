@@ -3,7 +3,8 @@ Note that although not advised, all mods on the [Quality of life](https://github
 On another note, unless you experience issues with one of the mods in the [performance & bug fix](https://github.com/AliCCfire/TFL-modpack/wiki/Modlist-Abstracts#performance--bug-fix-mods) segment, it's not recommended to remove them.
 
 
-## Main Mods
+# Main Mods
+## Spotlight
 - [**Backpacked**](https://curseforge.com/minecraft/mc-mods/backpacked-fabric) - A vanilla style backpack mod with customisation, pickpocketing, Trinkets integration, and more!
 - [**Bartering Station**](https://curseforge.com/minecraft/mc-mods/bartering-station) - Still running around bartering manually? Let's put those lazy piglins to work instead!
 - [**Create**](https://curseforge.com/minecraft/mc-mods/create-fabric) - Building Tools and Aesthetic Technology
