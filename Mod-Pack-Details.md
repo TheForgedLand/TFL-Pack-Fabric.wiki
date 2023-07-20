@@ -18,7 +18,6 @@ On another note, unless you experience issues with one of the mods in the [perfo
 - - [**Delightful Creators**](https://curseforge.com/minecraft/mc-mods/delightful-creators-fabric) - Making automation between Farmer's Delight and Create
 - - [**Expanded Delight**](https://curseforge.com/minecraft/mc-mods/expanded-delight) - An addon mod for Farmer's Delight that adds many more crops and functionality to the base mod
 - - [**Farmer's Knives**](https://curseforge.com/minecraft/mc-mods/farmers-knives) - Adds knives to Farmer's Delight for many other mods
-- - [**Farmer's Respite**](https://curseforge.com/minecraft/mc-mods/farmers-respite-fabric) - Tea addon for Farmer's Delight
 - - [**Nether's Delight**](https://curseforge.com/minecraft/mc-mods/nethers-delight-fabric) - Nether addon for Farmer's Delight
 - [**Origins**](https://curseforge.com/minecraft/mc-mods/origins) - Players choose an Origin at the beginning of the game to gain benefits and drawbacks
 - - [**Kitsune Origin**](https://curseforge.com/minecraft/mc-mods/kitsune-origin) - adds a kitsune origin to your world
