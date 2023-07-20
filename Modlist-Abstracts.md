@@ -3,7 +3,7 @@ Note that although not advised, all mods on the [Quality of life](https://github
 On another note, unless you experience issues with one of the mods in the [performance & bug fix](https://github.com/AliCCfire/TFL-modpack/wiki/Modlist-Abstracts#performance--bug-fix-mods) segment, it's not recommended to remove them.
 
 
-### Main Mods:
+### Main Mods
 - [**Backpacked**](https://curseforge.com/minecraft/mc-mods/backpacked-fabric) - A vanilla style backpack mod with customisation, pickpocketing, Trinkets integration, and more!
 - [**Bartering Station**](https://curseforge.com/minecraft/mc-mods/bartering-station) - Still running around bartering manually? Let's put those lazy piglins to work instead!
 - [**Create**](https://curseforge.com/minecraft/mc-mods/create-fabric) - Building Tools and Aesthetic Technology
@@ -32,7 +32,7 @@ On another note, unless you experience issues with one of the mods in the [perfo
 
 
 
-### Exploration and nature:
+### Exploration and nature
 - [**Additional Structures**](https://curseforge.com/minecraft/mc-mods/additional-structures-fabric) - Adds >180 new structures that integrate perfectly into your world!
 - [**Ecologics**](https://curseforge.com/minecraft/mc-mods/ecologics) - Simple vanilla biome updates, with fun mobs, blocks, and more!
 - [**Explorify – Dungeons & Structures**](https://curseforge.com/minecraft/mc-mods/explorify) - An integrated vanilla-friendly collection of new dungeons and structures
@@ -50,7 +50,7 @@ On another note, unless you experience issues with one of the mods in the [perfo
 
 
 
-### Decoraton & Architecture:
+### Decoraton & Architecture
 - [**Another Furniture**](https://curseforge.com/minecraft/mc-mods/another-furniture) - Vanilla-styled Minecraft furniture + decoration mod.
 - [**Architect's Palette**](https://curseforge.com/minecraft/mc-mods/architects-palette-fabric) - Build and tinker with various new blocks !
 - [**Better Lily Pads**](https://modrinth.com/mod/better-lily-pads) - Allows placing torches, candles and any other blocks on to lilypads
@@ -64,7 +64,7 @@ On another note, unless you experience issues with one of the mods in the [perfo
 
 
 
-### Userside Aesthetics & Quality of Life:
+### Userside Aesthetics & Quality of Life
 - [**Amecs**](https://curseforge.com/minecraft/mc-mods/amecs) - Improves your keys & controls setup by providing modifier keys and making multi-functional keys a thing.
 - [**Advancement Plaques**](https://curseforge.com/minecraft/mc-mods/advancement-plaques-fabric) - Replace those boring advancement popups with something flashier.
 - [**AppleSkin**](https://curseforge.com/minecraft/mc-mods/appleskin) - Adds some useful information about food/hunger to the HUD
@@ -102,7 +102,7 @@ On another note, unless you experience issues with one of the mods in the [perfo
 
 
 
-### Performance & bug fix mods:
+### Performance & bug fixes
 - [**Bad Log Remover**](https://curseforge.com/minecraft/mc-mods/bad-log-remover) - A mod that removes bad logging from the mod Effective v1.4
 - [**CleanCut**](https://curseforge.com/minecraft/mc-mods/cleancut) - Attack enemies through obstructions!
 - [**Clumps**](https://curseforge.com/minecraft/mc-mods/clumps) - Clumps XP orbs together to reduce lag
@@ -127,7 +127,7 @@ On another note, unless you experience issues with one of the mods in the [perfo
 
 
 
-### Libraries & Dependencies:
+### Libraries & Dependencies
 - [**Architectury API**](https://curseforge.com/minecraft/mc-mods/architectury-api) - An intermediary api aimed to ease developing multiplatform mods.
 - [**Balm**](https://curseforge.com/minecraft/mc-mods/balm-fabric) - Abstraction Layer (but not really)™ for Blay's multiplatform mods
 - [**CTM**](https://curseforge.com/minecraft/mc-mods/ctm-refabricated) - A Fork of CTM for Fabric for 1.18 & 1.19
