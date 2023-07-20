@@ -31,7 +31,7 @@
 - [**Create Fabric**](https://curseforge.com/minecraft/mc-mods/create-fabric) - Building Tools and Aesthetic Technology
 - [**Create Slice & Dice**](https://curseforge.com/minecraft/mc-mods/slice-and-dice) - Making automation for Farmers Delight more sensible
 - [**Create: Steam 'n' Rails**](https://curseforge.com/minecraft/mc-mods/create-steam-n-rails) - Adding depth to Create's rail network & steam system
-- [**CreativeCore**](https://curseforge.com/minecraft/mc-mods/creativecore) - a core mod
+- [**CreativeCore**](https://curseforge.com/minecraft/mc-mods/creativecore) - a core mod library required by ItemPhysics Lite
 - [**Cultural Delights [Fabric]**](https://curseforge.com/minecraft/mc-mods/cultural-delights-fabric) - A Farmer's Delight addon that adds food systems from around the world. 
 - [**Dave's Potioneering**](https://curseforge.com/minecraft/mc-mods/daves-potioneering) - Dave’s Potioneering is a mod that makes changes to how potions and alchemy work with the goal of making the brewing and use of potions much more enjoyable.
 - [**Decorative Blocks**](https://curseforge.com/minecraft/mc-mods/decorative-blocks) - Some new blocks to build with
@@ -60,7 +60,7 @@
 - [**Immersive structures**](https://curseforge.com/minecraft/mc-mods/immersive-structures) - Additional structure packs
 - [**Indium**](https://curseforge.com/minecraft/mc-mods/indium) - Sodium addon providing support for the Fabric Rendering API, based on Indigo
 - [**Inventory Profiles Next**](https://curseforge.com/minecraft/mc-mods/inventory-profiles-next) - Take control over you inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more. 
-- [**ItemPhysic Lite**](https://curseforge.com/minecraft/mc-mods/itemphysic-lite) - #spinning
+- [**ItemPhysic Lite**](https://curseforge.com/minecraft/mc-mods/itemphysic-lite) - Items now render flat on the floor instead of #spinning like in vanila 
 - [**ItemSwapper**](https://curseforge.com/minecraft/mc-mods/itemswapper) - Inventory update concept for hotswapping items. 
 - [**Just Another Void Dimension**](https://curseforge.com/minecraft/mc-mods/javd) - Adds Just Another Void Dimension
 - [**Kitsune Origin**](https://curseforge.com/minecraft/mc-mods/kitsune-origin) - adds a kitsune origin to your world
