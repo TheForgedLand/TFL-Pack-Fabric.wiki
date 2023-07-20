@@ -55,7 +55,7 @@
 - [**Freecam (Fabric/Forge)**](https://curseforge.com/minecraft/mc-mods/free-cam) - A simple, standalone freecam mod.
 - [**Fusion (Connected Textures)**](https://curseforge.com/minecraft/mc-mods/fusion-connected-textures) - Fusion allows resource packs to use additional texture and model types such as connected textures!
 - [**GeckoLib**](https://curseforge.com/minecraft/mc-mods/geckolib) - A 3D animation library for entities, blocks, items, armor, and more!
-- [**Iceberg [Fabric]**](https://curseforge.com/minecraft/mc-mods/iceberg-fabric) - A modding library that contains new events, helpers, and utilities to make modder's lives easier.
+- [**Iceberg [Fabric]**](https://curseforge.com/minecraft/mc-mods/iceberg-fabric) - A modding library that contains new events, helpers, and utilities to make modder's lives easier. It is required by Advancement Plaques.
 - [**Immersive Structures II: Nether edition**](https://curseforge.com/minecraft/mc-mods/immersive-structures-ii-nether-edition) - Additional nether structure packs
 - [**Immersive structures**](https://curseforge.com/minecraft/mc-mods/immersive-structures) - Additional structure packs
 - [**Indium**](https://curseforge.com/minecraft/mc-mods/indium) - Sodium addon providing support for the Fabric Rendering API, based on Indigo
