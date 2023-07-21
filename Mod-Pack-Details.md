@@ -123,32 +123,32 @@ On another note, unless you experience issues with one of the mods in the [perfo
 
 
 ## Libraries & Dependencies
-- [**Architectury API**](https://curseforge.com/minecraft/mc-mods/architectury-api) - An intermediary api aimed to ease developing multiplatform mods. ^[Required by:KubeJS]^
-- [**Balm**](https://curseforge.com/minecraft/mc-mods/balm-fabric) - Abstraction Layer (but not really)™ for Blay's multiplatform mods. ^[Required by:NetherPortalFix]^
+- [**Architectury API**](https://curseforge.com/minecraft/mc-mods/architectury-api) - An intermediary api aimed to ease developing multiplatform mods. [Required by:KubeJS]
+- [**Balm**](https://curseforge.com/minecraft/mc-mods/balm-fabric) - Abstraction Layer (but not really)™ for Blay's multiplatform mods. [Required by:NetherPortalFix]
 - [**CTM**](https://curseforge.com/minecraft/mc-mods/ctm-refabricated) - A Fork of CTM for Fabric for 1.18 & 1.19
 - [**Cloth Config API**](https://curseforge.com/minecraft/mc-mods/cloth-config) - Config Screen API for Minecraft
-- [**Collective**](https://modrinth.com/mod/collective) - 🎓 Collective is a shared library with common code for all of Serilum's mods. ^[Required by:Underwater Enchanting]^
-- [**CorgiLib**](https://curseforge.com/minecraft/mc-mods/corgilib) - A library mod containing code used across Corgi Taco's mods. ^[Required by: Oh The Biomes You'll Go]^
-- [**CreativeCore**](https://curseforge.com/minecraft/mc-mods/creativecore) - a core mod library ^[Required by: ItemPhysics Lite]^
+- [**Collective**](https://modrinth.com/mod/collective) - 🎓 Collective is a shared library with common code for all of Serilum's mods. [Required by:Underwater Enchanting]
+- [**CorgiLib**](https://curseforge.com/minecraft/mc-mods/corgilib) - A library mod containing code used across Corgi Taco's mods. [Required by: Oh The Biomes You'll Go]
+- [**CreativeCore**](https://curseforge.com/minecraft/mc-mods/creativecore) - a core mod library [Required by: ItemPhysics Lite]
 - [**Fabric API**](https://curseforge.com/minecraft/mc-mods/fabric-api) - Core API library for the Fabric toolchain
-- [**Fabric Language Kotlin**](https://curseforge.com/minecraft/mc-mods/fabric-language-kotlin) - Fabric language module for Kotlin. ^[Required by: Inventory Profiles Next, Roughly Enough LootTables, Roughly Enough Trades, Create Slice & Dice]^
+- [**Fabric Language Kotlin**](https://curseforge.com/minecraft/mc-mods/fabric-language-kotlin) - Fabric language module for Kotlin. [Required by: Inventory Profiles Next, Roughly Enough LootTables, Roughly Enough Trades, Create Slice & Dice]
 - [**Forge Config API Port**](https://curseforge.com/minecraft/mc-mods/forge-config-api-port-fabric) - Forge's whole config system provided to the Fabric ecosystem. Designed for a multiloader architecture.
-- [**Framework**](https://curseforge.com/minecraft/mc-mods/framework-fabric) - A library providing powerful utilities and common code for developers. ^[Required by: Backpacked]^
-- [**Fusion (Connected Textures)**](https://curseforge.com/minecraft/mc-mods/fusion-connected-textures) - Fusion allows resource packs to use additional texture and model types such as connected textures! ^[Required by:Rechiseled]^
-- [**GeckoLib**](https://curseforge.com/minecraft/mc-mods/geckolib) - A 3D animation library for entities, blocks, items, armor, and more! ^[Required by: Oh The Biomes You'll Go]^
-- [**Iceberg**](https://curseforge.com/minecraft/mc-mods/iceberg-fabric) - A modding library that contains new events, helpers, and utilities to make modder's lives easier. It is required by Advancement Plaques. ^[Required by: Advancement Plaques, Legendary Tooltips]^
+- [**Framework**](https://curseforge.com/minecraft/mc-mods/framework-fabric) - A library providing powerful utilities and common code for developers. [Required by: Backpacked]
+- [**Fusion (Connected Textures)**](https://curseforge.com/minecraft/mc-mods/fusion-connected-textures) - Fusion allows resource packs to use additional texture and model types such as connected textures! [Required by:Rechiseled]
+- [**GeckoLib**](https://curseforge.com/minecraft/mc-mods/geckolib) - A 3D animation library for entities, blocks, items, armor, and more! [Required by: Oh The Biomes You'll Go]
+- [**Iceberg**](https://curseforge.com/minecraft/mc-mods/iceberg-fabric) - A modding library that contains new events, helpers, and utilities to make modder's lives easier. It is required by Advancement Plaques. [Required by: Advancement Plaques, Legendary Tooltips]
 - [**KubeJS**](https://curseforge.com/minecraft/mc-mods/kubejs) - Edit recipes, add new custom items, script world events, all in JavaScript!
 - [**KubeJS Create**](https://curseforge.com/minecraft/mc-mods/kubejs-create) - KubeJS Create integration
 - [**M.R.U**](https://curseforge.com/minecraft/mc-mods/mru) - Mineblock's Repeated Utilities 
-- [**Moonlight Lib**](https://curseforge.com/minecraft/mc-mods/selene) - Lightweight library with utilities such as custom Villagers AI, custom Map Markers, First and third person item animations, dynamic assets and registration & more. ^[Required by: Every Compat]^
-- [**Pehkui**](https://curseforge.com/minecraft/mc-mods/pehkui) - Allows resizing of most entities, shrinking their size smaller or growing them larger. ^[Required by:Origins++]^
-- [**Prism**](https://curseforge.com/minecraft/mc-mods/prism-fabric) - A library all about color! Provides lots of color-related functionality for dependent mods. ^[Required by: Legendary Tooltips]^
-- [**Puzzles Lib**](https://curseforge.com/minecraft/mc-mods/puzzles-lib) - Why's it called Puzzles you ask? That's the puzzle! ^[Required by: Bartering Station]^
-- [**Resourceful Lib**](https://curseforge.com/minecraft/mc-mods/resourceful-lib) - Lib for Team Resourceful and more ^[Required by: Chipped]^
-- [**Rhino**](https://curseforge.com/minecraft/mc-mods/rhino) - A fork of Mozilla's Rhino library, modified for use in mods. ^[Required by: KubeJS]^
-- [**Satin API**](https://curseforge.com/minecraft/mc-mods/satin-api) - A library to help modders with shader usage ^[Required by: Effective]^
-- [**SuperMartijn642's Config Lib**](https://modrinth.com/mod/supermartijn642s-config-lib) - Config Lib makes dealing with config files just a bit easier. ^[Required by:Rechiseled]^
-- [**SuperMartijn642's Core Lib**](https://modrinth.com/mod/supermartijn642s-core-lib) - SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions! ^[Required by:Rechiseled, Rechiseled:Create]^
-- [**TerraBlender**](https://curseforge.com/minecraft/mc-mods/terrablender-fabric) - A library mod for adding biomes in a simple and compatible manner! ^[Required by: Oh The Biomes You'll Go]^
-- [**libIPN**](https://curseforge.com/minecraft/mc-mods/libipn) - Gui/Config Libarary for Inventory Profiles Next and related mods. ^[Required by: Inventory Profiles Next]^
-- [**oωo (owo-lib)**](https://curseforge.com/minecraft/mc-mods/owo-lib) - A general utility, GUI and config library for modding on Fabric and Quilt ^[Required by:Architect's Palette]^
+- [**Moonlight Lib**](https://curseforge.com/minecraft/mc-mods/selene) - Lightweight library with utilities such as custom Villagers AI, custom Map Markers, First and third person item animations, dynamic assets and registration & more. [Required by: Every Compat]
+- [**Pehkui**](https://curseforge.com/minecraft/mc-mods/pehkui) - Allows resizing of most entities, shrinking their size smaller or growing them larger. [Required by:Origins++]
+- [**Prism**](https://curseforge.com/minecraft/mc-mods/prism-fabric) - A library all about color! Provides lots of color-related functionality for dependent mods. [Required by: Legendary Tooltips]
+- [**Puzzles Lib**](https://curseforge.com/minecraft/mc-mods/puzzles-lib) - Why's it called Puzzles you ask? That's the puzzle! [Required by: Bartering Station]
+- [**Resourceful Lib**](https://curseforge.com/minecraft/mc-mods/resourceful-lib) - Lib for Team Resourceful and more [Required by: Chipped]
+- [**Rhino**](https://curseforge.com/minecraft/mc-mods/rhino) - A fork of Mozilla's Rhino library, modified for use in mods. [Required by: KubeJS]
+- [**Satin API**](https://curseforge.com/minecraft/mc-mods/satin-api) - A library to help modders with shader usage [Required by: Effective]
+- [**SuperMartijn642's Config Lib**](https://modrinth.com/mod/supermartijn642s-config-lib) - Config Lib makes dealing with config files just a bit easier. [Required by:Rechiseled]
+- [**SuperMartijn642's Core Lib**](https://modrinth.com/mod/supermartijn642s-core-lib) - SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions! [Required by:Rechiseled, Rechiseled:Create]
+- [**TerraBlender**](https://curseforge.com/minecraft/mc-mods/terrablender-fabric) - A library mod for adding biomes in a simple and compatible manner! [Required by: Oh The Biomes You'll Go]
+- [**libIPN**](https://curseforge.com/minecraft/mc-mods/libipn) - Gui/Config Libarary for Inventory Profiles Next and related mods. [Required by: Inventory Profiles Next]
+- [**oωo (owo-lib)**](https://curseforge.com/minecraft/mc-mods/owo-lib) - A general utility, GUI and config library for modding on Fabric and Quilt [Required by:Architect's Palette]
