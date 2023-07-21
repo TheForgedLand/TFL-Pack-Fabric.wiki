@@ -49,7 +49,6 @@ On another note, unless you experience issues with one of the mods in the [perfo
 ### Decoraton & Architecture
 - [**Another Furniture**](https://curseforge.com/minecraft/mc-mods/another-furniture) - Vanilla-styled Minecraft furniture + decoration mod.
 - [**Architect's Palette**](https://curseforge.com/minecraft/mc-mods/architects-palette-fabric) - Build and tinker with various new blocks !
-- [**Better Lily Pads**](https://modrinth.com/mod/better-lily-pads) - Allows placing torches, candles and any other blocks on to lilypads
 - [**Chimes**](https://curseforge.com/minecraft/mc-mods/chimes) - Wind chimes that create ambient noises for your base.
 - [**Chipped**](https://curseforge.com/minecraft/mc-mods/chipped) - Every block deserves a friend.
 - [**Decorative Blocks**](https://curseforge.com/minecraft/mc-mods/decorative-blocks) - Some new blocks to build with
