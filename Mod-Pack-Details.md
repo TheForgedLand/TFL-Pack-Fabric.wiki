@@ -148,7 +148,5 @@ On another note, unless you experience issues with one of the mods in the [perfo
 - [**Resourceful Lib**](https://curseforge.com/minecraft/mc-mods/resourceful-lib) - Lib for Team Resourceful and more [Required by: Chipped]
 - [**Rhino**](https://curseforge.com/minecraft/mc-mods/rhino) - A fork of Mozilla's Rhino library, modified for use in mods. [Required by: KubeJS]
 - [**Satin API**](https://curseforge.com/minecraft/mc-mods/satin-api) - A library to help modders with shader usage [Required by: Effective]
-- [**SuperMartijn642's Config Lib**](https://modrinth.com/mod/supermartijn642s-config-lib) - Config Lib makes dealing with config files just a bit easier. [Required by:Rechiseled]
-- [**SuperMartijn642's Core Lib**](https://modrinth.com/mod/supermartijn642s-core-lib) - SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions! [Required by:Rechiseled, Rechiseled:Create]
 - [**TerraBlender**](https://curseforge.com/minecraft/mc-mods/terrablender-fabric) - A library mod for adding biomes in a simple and compatible manner! [Required by: Oh The Biomes You'll Go]
 - [**Yet Another Config Lib**](https://www.curseforge.com/minecraft/mc-mods/yacl) -  A builder-based configuration library for Minecraft. [Required by: Sleep Warp]
