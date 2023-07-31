@@ -10,6 +10,9 @@ Main mods:
 * [Performance & Bug Fixes](https://github.com/AliCCfire/TFL-modpack/wiki/Mod-Pack-Details#performance--bug-fixes)
 * [Libraries & Dependencies](https://github.com/AliCCfire/TFL-modpack/wiki/Mod-Pack-Details#libraries--dependencies)
 
+
+***
+
 # Main Mods
 ## Spotlight
 - [**Backpacked**](https://curseforge.com/minecraft/mc-mods/backpacked-fabric) - A vanilla style backpack mod with customisation, pickpocketing, Trinkets integration, and more!
