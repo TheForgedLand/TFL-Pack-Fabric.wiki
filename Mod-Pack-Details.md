@@ -20,6 +20,7 @@ On another note, unless you experience issues with one of the mods in the [perfo
   - [**Expanded Delight**](https://curseforge.com/minecraft/mc-mods/expanded-delight) - An addon mod for Farmer's Delight that adds many more crops and functionality to the base mod
   - [**Farmer's Knives**](https://curseforge.com/minecraft/mc-mods/farmers-knives) - Adds knives to Farmer's Delight for many other mods
   - [**Nether's Delight**](https://curseforge.com/minecraft/mc-mods/nethers-delight-fabric) - Nether addon for Farmer's Delight
+- [**More Bundles!**](https://www.curseforge.com/minecraft/mc-mods/more-bundles) - Adds many new bundles and features!
 - [**Origins**](https://curseforge.com/minecraft/mc-mods/origins) - Players choose an Origin at the beginning of the game to gain benefits and drawbacks
   - [**Kitsune Origin**](https://curseforge.com/minecraft/mc-mods/kitsune-origin) - adds a kitsune origin to your world
   - [**Origins++**](https://modrinth.com/mod/origins-plus-plus) - A collection of more than 100 origins to fully expand the origins experience.
@@ -54,9 +55,7 @@ On another note, unless you experience issues with one of the mods in the [perfo
 - [**Architect's Palette**](https://curseforge.com/minecraft/mc-mods/architects-palette-fabric) - Build and tinker with various new blocks !
 - [**Chimes**](https://curseforge.com/minecraft/mc-mods/chimes) - Wind chimes that create ambient noises for your base.
 - [**Chipped**](https://curseforge.com/minecraft/mc-mods/chipped) - Every block deserves a friend.
-- [**Every Compat (Wood Good)**](https://modrinth.com/mod/every-compat) - Universal Wood Compat: Quark, Twilight Forest, Twigs, Another Furniture, Farmers Delight, Macaw's,  Valhelsia, Architects Palette, Deco Blocks, Crayfish FM
-- [**Rechiseled**](https://curseforge.com/minecraft/mc-mods/rechiseled) - Rechiseled allows you to chisel blocks into various decorative blocks with connected textures!
-  - [**Rechiseled: Create**](https://curseforge.com/minecraft/mc-mods/rechiseled-create) - Rechiseled: Create adds new decorative variants of blocks in Create!
+- [**Every Compat (Wood Good)**](https://modrinth.com/mod/every-compat) - Universal Wood Compat: Quark, Twilight Forest, Twigs, Another Furniture, Farmers Delight, Macaw's,  Valhelsia, Architects Palette, Deco Blocks, Crayfish FM...
 
 
 
@@ -118,8 +117,6 @@ On another note, unless you experience issues with one of the mods in the [perfo
   - [**Reese's Sodium Options**](https://modrinth.com/mod/reeses-sodium-options) - Alternative Options Menu for Sodium
   - [**Sodium Extra**](https://modrinth.com/mod/sodium-extra) - Features that shouldn't be in Sodium.
 - [**Starlight**](https://curseforge.com/minecraft/mc-mods/starlight) - Rewrites the light engine to fix lighting performance and lighting errors
-- [**XL Packets**](https://curseforge.com/minecraft/mc-mods/xl-packets-fabric) - Larger Packet Size Limit
-
 
 
 
