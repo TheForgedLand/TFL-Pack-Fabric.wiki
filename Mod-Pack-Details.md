@@ -12,9 +12,9 @@ On another note, unless you experience issues with one of the mods in the [perfo
   - [**Create Deco**](https://curseforge.com/minecraft/mc-mods/create-deco-fabric) - Fabric port of the Create Deco Addon
   - [**Create Enchantment Industry**](https://curseforge.com/minecraft/mc-mods/create-enchantment-industry-fabric) - Automatic Enchanting, with Create.
   - [**Create Slice & Dice**](https://curseforge.com/minecraft/mc-mods/slice-and-dice) - Making automation for Farmers Delight more sensible
-  - [**Create: Steam 'n' Rails**](https://curseforge.com/minecraft/mc-mods/create-steam-n-rails) - Adding depth to Create's rail network & steam system
-- [**Dave's Potioneering**](https://curseforge.com/minecraft/mc-mods/daves-potioneering) - Dave’s Potioneering is a mod that makes changes to how potions and alchemy work with the goal of making the brewing and use of potions much more enjoyable.
+  - [**Create: Steam 'n' Rails**](https://curseforge.com/minecraft/mc-mods/create-steam-n-rails) - Adding depth to Create's rail network & steam system.
 - [**Farmer's Delight**](https://curseforge.com/minecraft/mc-mods/farmers-delight-fabric) - This is a mod that gently expands upon farming and cooking in Minecraft.
+  - [**Brewin' And Chewin'**](https://www.curseforge.com/minecraft/mc-mods/brewin-and-chewin) - Brew your own kombucha and make actual cheese!
   - [**Cultural Delights**](https://curseforge.com/minecraft/mc-mods/cultural-delights-fabric) - A Farmer's Delight addon that adds food systems from around the world. 
   - [**Delightful Creators**](https://curseforge.com/minecraft/mc-mods/delightful-creators-fabric) - Making automation between Farmer's Delight and Create
   - [**Expanded Delight**](https://curseforge.com/minecraft/mc-mods/expanded-delight) - An addon mod for Farmer's Delight that adds many more crops and functionality to the base mod
@@ -54,7 +54,6 @@ On another note, unless you experience issues with one of the mods in the [perfo
 - [**Architect's Palette**](https://curseforge.com/minecraft/mc-mods/architects-palette-fabric) - Build and tinker with various new blocks !
 - [**Chimes**](https://curseforge.com/minecraft/mc-mods/chimes) - Wind chimes that create ambient noises for your base.
 - [**Chipped**](https://curseforge.com/minecraft/mc-mods/chipped) - Every block deserves a friend.
-- [**Decorative Blocks**](https://curseforge.com/minecraft/mc-mods/decorative-blocks) - Some new blocks to build with
 - [**Every Compat (Wood Good)**](https://modrinth.com/mod/every-compat) - Universal Wood Compat: Quark, Twilight Forest, Twigs, Another Furniture, Farmers Delight, Macaw's,  Valhelsia, Architects Palette, Deco Blocks, Crayfish FM
 - [**Rechiseled**](https://curseforge.com/minecraft/mc-mods/rechiseled) - Rechiseled allows you to chisel blocks into various decorative blocks with connected textures!
   - [**Rechiseled: Create**](https://curseforge.com/minecraft/mc-mods/rechiseled-create) - Rechiseled: Create adds new decorative variants of blocks in Create!
