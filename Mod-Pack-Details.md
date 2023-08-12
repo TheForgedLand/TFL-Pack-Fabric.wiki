@@ -3,7 +3,7 @@ Note that although not advised, all mods on the [Quality of life](https://github
 On another note, unless you experience issues with one of the mods in the [performance & bug fix](https://github.com/AliCCfire/TFL-modpack/wiki/Modlist-Abstracts#performance--bug-fix-mods) segment, it's not recommended to remove them.
 
 Main mods:
-* [spotlight](Https://github.com/AliCCfire/TFL-modpack/wiki/Mod-Pack-Details#spotlight)
+* [Spotlight](Https://github.com/AliCCfire/TFL-modpack/wiki/Mod-Pack-Details#spotlight)
   * [Exploration and Nature](https://github.com/AliCCfire/TFL-modpack/wiki/Mod-Pack-Details#exploration-and-nature)
   * [Decoration & Architecture ](https://github.com/AliCCfire/TFL-modpack/wiki/Mod-Pack-Details#decoraton--architecture)
 * [Userside Aesthetics & Quality of Life](https://github.com/AliCCfire/TFL-modpack/wiki/Mod-Pack-Details#userside-aesthetics--quality-of-life)
